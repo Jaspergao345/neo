@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable type="KIND_SpriteKind" id="-JE,oXx37d0bxLkOW0Lp">Player</variable><variable type="KIND_SpriteKind" id=":Vy2hJwdTuAp^8~B_o.(">Projectile</variable><variable type="KIND_SpriteKind" id="WEF_ubS01B8Z+Zn{_0Uc">Food</variable><variable type="KIND_SpriteKind" id="!:kM~@p#bm+c+g7:W/*L">Enemy</variable><variable id="`Wg0~zK`mvX%%FP{{G4J">Wu</variable><variable id="a;0V@7o$QExo/~S1U!Oa">mySprite</variable></variables><block type="pxt-on-start" id="L03`WIGE6@pIysJ3GB21" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="A?xZ*-l)wAFxk4m7gS+]"><field name="VAR" id="`Wg0~zK`mvX%%FP{{G4J">Wu</field><value name="VALUE"><shadow type="math_number" id="k0$u*^/))Ka3zYKbkhKj"><field name="NUM">0</field></shadow><block type="spritescreate" id="1+^^.yWGdQ[U/X^ha0ZD"><value name="img"><shadow type="screen_image_picker" id="#@XRQ^oGELX;fEqg$-:a"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . 3 3 3 3 3 3 3 3 3 3 3 . . 
+. . . 9 . . . . . . . . 9 3 . . 
+. . . 3 . . . . . . . . . 3 . . 
+. . . 3 f . . . . . f . . 3 . . 
+. . . 3 f f . . . . f . . 3 . . 
+. . . 3 f f f f f f f . . 3 . . 
+. . . 3 . . . . . . . . 3 3 . . 
+. . . 3 3 3 3 3 3 3 . . 3 . . . 
+. . . . . . . . . 3 3 3 3 . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id=":V{l$Y?~9nRF5fEms2sd"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="game_control_sprite" id=":JrZy*G#pU.vV=bkPID5"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="ra5]n;m{JhhSDeggvK]H"><field name="VAR" id="`Wg0~zK`mvX%%FP{{G4J">Wu</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="KeZNhsOEL.2SH;~Ug9:!"><field name="speed">100</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="Mg^b3KPSZEtyJ6R7TDm8"><field name="speed">100</field></shadow></value></block></next></block></statement></block></xml>
